@@ -1,6 +1,6 @@
 ## Input parameters:
 The state of the surrounding cells:
-* nearest (first) circle (enumerate all cells starting from the top,  counterclockwise)
+* nearest (first) circle (enumerate all cells starting from the top left corner,  counterclockwise)
 * second circle
 * etc.
 
