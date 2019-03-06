@@ -13,9 +13,13 @@ Field cells description:
 '0', '1', '2', '3', '4', '5', '6', '7', '8' - amount of nearest mines
 
 Predict description:
+
 'c' - clear cell
+
 '*' - cell with mine
+
 '?' - unknown/unpredicable state
+
 
 [[Tetragonal solver]]
 
